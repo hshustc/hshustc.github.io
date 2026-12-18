@@ -1,4 +1,8 @@
 # 🔥 News
+- *2026.12*: 🎉🎉 Two Papers Accepted by International Conference on Learning Representations (ICLR2027, CCF-A).
+- *2026.12*: 🎉 One Paper Accepted by AAAI Conference on Artificial Intelligence (AAAI2027, CCF-A).
+- *2026.11*: 🎉 One Paper Accepted by Pattern Recognition (PR).
+- *2026.11*: 🎉 One Paper Accepted by IEEE Transactions on Systems, Man, and Cybernetics: Systems (TSMC).
 - *2026.10*: 🎉 **Recognized as a World's Top 2% Scientist by Stanford/Elsevier for the third straight year.**
 - *2026.09*: 🎉 One Paper Accepted by Conference on Neural Information Processing Systems (NeurIPS2026, CCF-A).
 - *2026.08*: 🎉 One Paper Accepted by Conference on Empirical Methods in Natural Language Processing (EMNLP2026).
